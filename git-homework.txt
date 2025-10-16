@@ -1,1 +1,1 @@
-What is the difference between Git and Github?: Git is a tool that lets is track changes in code on our computer while Github is a cloud that letes us store and share the Git repositories with others
+What’s the difference between ‘git add <file>’, ‘git add .’, and ‘git add -A?: git add <file> adds one specific file to be committed, git add . adds all changes in the current folder and its subfolders, and git add -A adds all changes in the entire repository, including new, modified, and deleted files everywhere.
