@@ -1,0 +1,1 @@
+What is the difference between Git and Github?: Git is a tool that lets is track changes in code on our computer while Github is a cloud that letes us store and share the Git repositories with others
