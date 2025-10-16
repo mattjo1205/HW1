@@ -1,1 +1,1 @@
-What does git push do? What does git pull do?: git push sends local commits to Github while pull brings new commits from Github to local machine
+What’s the difference between fetch and pull?: Fetch downloads updates from Github but doesn't update local files while pull downloads the updates and merges them with the local files.
